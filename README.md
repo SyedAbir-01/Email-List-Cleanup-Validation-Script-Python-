@@ -1,2 +1,12 @@
-# Email-List-Cleanup-Validation-Script-Python-
-Python automation script to clean email lists by removing duplicates and invalid email formats, delivering a clean CSV ready for use.
+# Email List Cleaner (Python)
+
+This Python script cleans email lists stored in CSV format.
+
+## Features
+- Removes duplicate emails
+- Removes invalid email formats
+- Outputs a clean CSV file
+
+## How to Run
+```bash
+python clean_emails.py
